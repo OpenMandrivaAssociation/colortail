@@ -1,8 +1,8 @@
 Summary: 	A colorised tail with configuration files
 Name:		colortail
 Version:	0.3.3
-Release:	2
-URL:		https://joakimandersson.se/projects/colortail/
+Release:	3
+URL:		https://github.com/joakim666/colortail
 Source:		%{name}-%{version}.tar.gz
 License:	GPLv2+
 Group:		Monitoring
